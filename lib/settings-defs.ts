@@ -1,9 +1,9 @@
 export type Field = { k: string; label: string; def: string; type?: 'text' | 'area' | 'color' | 'bool' | 'number' | 'image'; hint?: string };
 export const GROUPS: { title: string; fields: Field[] }[] = [
   { title: 'Identitas situs', fields: [
-    { k: 'site_name', label: 'Nama situs', def: 'JonNews' },
-    { k: 'site_tagline', label: 'Slogan', def: 'Informasi Cepat, Berita Terpercaya' },
-    { k: 'site_description', label: 'Deskripsi situs (SEO)', type: 'area', def: 'Portal berita dan media digital JonNews.' },
+    { k: 'site_name', label: 'Nama situs', def: 'Doyong24jam' },
+    { k: 'site_tagline', label: 'Slogan', def: 'Kabar Terpercaya Tanpa Jeda' },
+    { k: 'site_description', label: 'Deskripsi situs (SEO)', type: 'area', def: 'Portal berita dan media digital Doyong24jam.' },
     { k: 'logo_url', label: 'Logo (latar terang)', type: 'image', def: '/logo.png' },
     { k: 'logo_dark_url', label: 'Logo (latar gelap, footer)', type: 'image', def: '/logo-dark.png' },
     { k: 'og_image_url', label: 'Gambar default saat dibagikan', type: 'image', def: '/og.jpg' },
