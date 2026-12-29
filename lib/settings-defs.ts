@@ -9,8 +9,8 @@ export const GROUPS: { title: string; fields: Field[] }[] = [
     { k: 'og_image_url', label: 'Gambar default saat dibagikan', type: 'image', def: '/og.jpg' },
   ] },
   { title: 'Warna', fields: [
-    { k: 'primary_color', label: 'Warna utama', type: 'color', def: '#0b1f5c' },
-    { k: 'accent_color', label: 'Warna aksen', type: 'color', def: '#d90b0b' },
+    { k: 'primary_color', label: 'Warna utama', type: 'color', def: '#0b0b0b' },
+    { k: 'accent_color', label: 'Warna aksen', type: 'color', def: '#f5b301' },
   ] },
   { title: 'Beranda & daftar berita', fields: [
     { k: 'show_breaking', label: 'Tampilkan bar berita terkini', type: 'bool', def: '1' },

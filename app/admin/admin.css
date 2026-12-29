@@ -1,15 +1,15 @@
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
-.tabs button,.act button{background:#fff;color:#0b1f5c;border-color:#b8bfd0}
-.tabs button.on{background:#0b1f5c;color:#fff}
+.tabs button,.act button{background:#fff;color:var(--navy);border-color:#bdbab0}
+.tabs button.on{background:var(--navy);color:var(--red);border-color:var(--navy)}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
-.stats div{border:1px solid #dde1ec;border-radius:8px;padding:10px 14px}
-.stats b{display:block;font-size:26px;color:#0b1f5c}
-.table{overflow-x:auto;margin-top:12px;border:1px solid #dde1ec;border-radius:8px}
+.stats div{border:1px solid #e7e5df;border-radius:8px;padding:10px 14px}
+.stats b{display:block;font-size:26px;color:var(--navy)}
+.table{overflow-x:auto;margin-top:12px;border:1px solid #e7e5df;border-radius:8px}
 .table table{width:100%;min-width:640px;border-collapse:collapse;font-size:14px}
-.table th,.table td{padding:10px;text-align:left;border-bottom:1px solid #dde1ec;overflow-wrap:normal}
-.table th{background:#f1f3f9}
+.table th,.table td{padding:10px;text-align:left;border-bottom:1px solid #e7e5df;overflow-wrap:normal}
+.table th{background:#f4f2ec}
 .act{display:flex;gap:6px}
-fieldset{border:1px solid #dde1ec;border-radius:8px;display:grid;gap:10px;padding:12px 14px}
-legend{font-weight:700;color:#0b1f5c;padding:0 6px}
+fieldset{border:1px solid #e7e5df;border-radius:8px;display:grid;gap:10px;padding:12px 14px}
+legend{font-weight:700;color:var(--navy);padding:0 6px}
 .form label small{display:block;color:#4a5268}
 .table td input:not([type=checkbox]){width:100%;min-width:120px}
