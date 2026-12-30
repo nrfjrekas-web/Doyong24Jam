@@ -1,5 +1,5 @@
 {
-  "name": "doyong24jam",
+  "name": "Doyong24Jam",
   "main": ".open-next/worker.js",
   "compatibility_date": "2026-12-01",
   "compatibility_flags": ["nodejs_compat"],
